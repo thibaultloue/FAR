@@ -53,6 +53,8 @@ import {
   FarRosterToinelag,
   FarRosterToinelagPlus,
 } from "./decks/farRoster.layouts.jsx";
+import { LaPorteBusiness, LaPorteCover, LaPorteCyril, LaPorteCyrilAudience, LaPorteGroup, LaPorteStudio, LaPorteStudioAudience } from "./decks/groupeLaPorte.layouts.jsx";
+import { ToinelagOralbBoard } from "./decks/toinelagOralb.layouts.jsx";
 
 const LAYOUTS = {
   cover: Cover,
@@ -150,6 +152,14 @@ const LAYOUTS = {
   farRosterBek: FarRosterBek,
   farRosterTeeqzy: FarRosterTeeqzy,
   farRosterClose: FarRosterClose,
+  laPorteCover: LaPorteCover,
+  laPorteGroup: LaPorteGroup,
+  laPorteCyril: LaPorteCyril,
+  laPorteCyrilAudience: LaPorteCyrilAudience,
+  laPorteStudio: LaPorteStudio,
+  laPorteStudioAudience: LaPorteStudioAudience,
+  laPorteBusiness: LaPorteBusiness,
+  toinelagOralbBoard: ToinelagOralbBoard,
 };
 
 function SlideShell({ kicker, source, sourceLinks, children, style }) {
@@ -2063,7 +2073,7 @@ export function CampaignCover({ slide, logos }) {
               ))}
             </Display>
             {slide.context ? (
-              <Body lead style={{ marginTop: "calc(16px * var(--fs-u))", fontSize: `calc(${slide.contextSize || 22}px * var(--fs-u))`, color: "inherit", opacity: 0.88, whiteSpace: "nowrap" }}>
+              <Body lead style={{ marginTop: "calc(16px * var(--fs-u))", fontSize: `calc(${slide.contextSize || 22}px * var(--fs-u))`, color: "inherit", opacity: 0.88, whiteSpace: slide.contextWrap ? "normal" : "nowrap", maxWidth: slide.contextWrap ? "22em" : undefined }}>
                 {slide.context}
               </Body>
             ) : null}

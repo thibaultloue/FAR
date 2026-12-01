@@ -485,20 +485,6 @@ const TC = {
   ex:A, exT:B, no:"rgba(255,255,255,.05)", noT:W, noBrd:"rgba(255,255,255,.08)",
   section:A, sectionT:B, cR:16, cBf:"blur(12px)", lv:"yellow",
 };
-const TPonant = {
-  bg:"#0A1B33", c:"#F4EFE6", c2:"#C9A24B", m:"rgba(244,239,230,.62)", d:"rgba(244,239,230,.26)",
-  a:"#C9A24B", a2:"#F4EFE6",
-  card:"rgba(255,255,255,.05)", cardT:"#F4EFE6",
-  cardAlt:"rgba(201,162,75,.1)",
-  pill:"rgba(201,162,75,.12)", pillA:"rgba(201,162,75,.22)",
-  brd:"rgba(244,239,230,.13)",
-  bar:"rgba(244,239,230,.1)", barF:"#C9A24B",
-  nav:"#C9A24B", navT:"#0A1B33", note:"#F4EFE6", noteT:"#0A1B33",
-  th:"#C9A24B", thT:"#0A1B33",
-  th2:"rgba(255,255,255,.06)", th2T:"#F4EFE6",
-  ex:"#C9A24B", exT:"#0A1B33", no:"rgba(255,255,255,.05)", noT:"#F4EFE6", noBrd:"rgba(244,239,230,.13)",
-  section:"#C9A24B", sectionT:"#0A1B33", cR:16, cBf:"blur(12px)", lv:"white",
-};
 const TWhiteDesert = {
   bg:"#081521", c:"#EAF4F8", c2:"#6FB7D6", m:"rgba(234,244,248,.64)", d:"rgba(234,244,248,.3)",
   a:"#5FB3D9", a2:"#EAF4F8",
@@ -612,7 +598,7 @@ const TOtacosPepe = {
   section:"#E30713", sectionT:"#FFF4C7", cR:18, cS:"none", lv:"black", logoVariant:"black",
 };
 const TProfil = T1;
-const TM = { case1:T1, farposition:T1, farposition2:T1, farposition3:TFarPos3, sponsors2027:TSponsors2027, sponsors2027fgc:TSponsors2027Fgc, sponsors2027toinelag:TSponsors2027Toinelag, farmarques:TFarMarques, stratcom:T1, farroster:T1, case2:T2, grandjd:TGrandJd, grandjd2:TGrandJd2, bouseuh:TBouseuh, unchained:TUnchained, shopify:TS, rode:TR, fastgoodcuisine:TFGC, fgcmarque:TFGCMarque, fgcpicard:TFGCPicard, fgcdeliveroo:TFgcDeliveroo, fgcmarmiton:T1, toinelag:TToinelag, toinelagplaydoh:TToinelag, toinelagikea:TToinelagIkea, cyrilclubmed:TC, cyrilmp4:TC, ponant:TPonant, whitedesert:TWhiteDesert, orientexpress:TOrientExpress, belmond:TBelmond, garmin:TGarmin, edf:TEdf, cyrilslip:TSlip, otacospepe:TOtacosPepe, profil:TProfil };
+const TM = { case1:T1, farposition:T1, farposition2:T1, farposition3:TFarPos3, sponsors2027:TSponsors2027, sponsors2027fgc:TSponsors2027Fgc, sponsors2027toinelag:TSponsors2027Toinelag, farmarques:TFarMarques, stratcom:T1, farroster:T1, case2:T2, grandjd:TGrandJd, grandjd2:TGrandJd2, bouseuh:TBouseuh, unchained:TUnchained, shopify:TS, rode:TR, fastgoodcuisine:TFGC, fgcmarque:TFGCMarque, fgcpicard:TFGCPicard, fgcdeliveroo:TFgcDeliveroo, fgcmarmiton:T1, toinelag:TToinelag, toinelagplaydoh:TToinelag, toinelagikea:TToinelagIkea, cyrilclubmed:TC, cyrilmp4:TC, whitedesert:TWhiteDesert, orientexpress:TOrientExpress, belmond:TBelmond, garmin:TGarmin, edf:TEdf, cyrilslip:TSlip, otacospepe:TOtacosPepe, profil:TProfil };
 
 // ─── FONTS ────────────────────────────────────────────────────────────────────
 const FC = `@import url('https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Figtree:ital,wght@0,300..900;1,300..900&family=Inter:opsz,wght@14..32,300..800&family=JetBrains+Mono:wght@400;500;600&family=Karla:ital,wght@0,400..700;1,400..700&display=swap');
@@ -810,7 +796,6 @@ const SV={
   toinelagplaydoh:{i:{opacity:0,y:32},a:{opacity:1,y:0},e:{opacity:0,y:-26},t:{type:"spring",stiffness:260,damping:26}},
   toinelagikea:{i:{opacity:0,y:32},a:{opacity:1,y:0},e:{opacity:0,y:-26},t:{type:"spring",stiffness:260,damping:26}},
   cyrilclubmed:{i:{opacity:0,scale:.97},a:{opacity:1,scale:1},e:{opacity:0,scale:.97},t:{duration:.4,ease:[.25,.46,.45,.94]}},
-  ponant:{i:{opacity:0,scale:.97},a:{opacity:1,scale:1},e:{opacity:0,scale:.97},t:{duration:.4,ease:[.25,.46,.45,.94]}},
   whitedesert:{i:{opacity:0,scale:.97},a:{opacity:1,scale:1},e:{opacity:0,scale:.97},t:{duration:.4,ease:[.25,.46,.45,.94]}},
   orientexpress:{i:{opacity:0,scale:.97},a:{opacity:1,scale:1},e:{opacity:0,scale:.97},t:{duration:.4,ease:[.25,.46,.45,.94]}},
   belmond:{i:{opacity:0,scale:.97},a:{opacity:1,scale:1},e:{opacity:0,scale:.97},t:{duration:.4,ease:[.25,.46,.45,.94]}},
@@ -2619,163 +2604,6 @@ r:(t,back)=><div>
 ];
 
 // ═══════════════════════════════════════════════════════════════════════════════
-// PONANT × CYRILMP4  -  PITCH IDÉE CROISIÈRE DE LUXE  -  7 SLIDES
-// ═══════════════════════════════════════════════════════════════════════════════
-const SPonant = [
-{title:"PONANT × CYRILmp4",
-r:t=><div style={{display:"flex",flexDirection:"column",alignItems:"center",justifyContent:"center",minHeight:"64vh",textAlign:"center",width:"100%"}}>
-  <div style={{display:"flex",alignItems:"center",gap:18,marginBottom:22}}>
-    <FarLogo size={72} variant={t.lv}/>
-    <div style={{width:1,height:28,background:t.brd}}/>
-    <div style={{...se,fontSize:30,fontWeight:400,letterSpacing:6,color:t.a}}>PONANT</div>
-    <div style={{width:1,height:28,background:t.brd}}/>
-    <img src={pu("/cyrilmp4.png")} alt="CYRILmp4" style={{width:64,height:64,borderRadius:"50%",objectFit:"cover",border:`3px solid ${t.a}`}}/>
-  </div>
-  <div style={{...mo,fontSize:11,fontWeight:600,letterSpacing:2.5,padding:"7px 14px",background:t.pill,borderRadius:8,display:"inline-block",color:t.c2,marginBottom:20}}>PONANT × CYRILMP4</div>
-  <div style={{...se,fontSize:42,fontWeight:900,lineHeight:1.1,maxWidth:920,margin:"0 auto 14px",color:t.c}}>{"J'ai cherché tous les détails cachés d'une croisière de luxe."}</div>
-  <div style={{...sa,fontSize:19,color:t.a,fontWeight:700,lineHeight:1.3,maxWidth:780,margin:"0 auto 16px"}}>Un format enquête immersive YouTube où Cyril traque ce qui fait, vraiment, le luxe à bord.</div>
-</div>},
-
-{title:"CYRILmp4",
-r:t=><div style={{display:"flex",gap:28,alignItems:"stretch"}}>
-  <div style={{flex:3,display:"flex",flexDirection:"column",justifyContent:"center"}}>
-    <Tg t={t}>LE TALENT</Tg>
-    <Hl t={t} s={{fontSize:36}}>{"CYRILmp4, le créateur de l'immersion longue durée."}</Hl>
-    <Sh t={t}>{"Sur MP4, Cyril construit des formats « 24h / 100h dans… » : exploration, tension narrative, curiosité et sens du détail. Un regard neuf et crédible pour décrypter l'univers d'exception de PONANT."}</Sh>
-    <div style={{display:"grid",gridTemplateColumns:"repeat(4, 1fr)",gap:10,marginBottom:20}}>
-      {[{v:"5,21M",l:"abonnés YouTube (MP4)"},{v:"8,5M+",l:"audience cumulée"},{v:"15 ans",l:"d'ancienneté créateur"},{v:"872K",l:"moyenne de vues"}].map((s,i)=><div key={i} style={{padding:"12px 10px",borderRadius:10,background:t.card,border:`1px solid ${t.brd}`,textAlign:"center"}}>
-        <div style={{...se,fontSize:22,fontWeight:800,color:t.a}}>{s.v}</div>
-        <div style={{...sa,fontSize:11,color:t.m,marginTop:4,lineHeight:1.35}}>{s.l}</div>
-      </div>)}
-    </div>
-    {[
-      {t:"Formats signature",d:"« 24H sur le train le plus dangereux du monde », « 100H dans un lac radioactif » : immersion totale et œil d'enquêteur."},
-      {t:"Territoire",d:"Exploration, voyage, coulisses : Cyril sait rendre désirable un lieu en le racontant de l'intérieur."},
-    ].map((a,i)=><div key={i} style={{display:"flex",gap:10,padding:"8px 0",borderBottom:i<1?`1px solid ${t.brd}`:"none"}}>
-      <div style={{...sa,fontSize:14,fontWeight:700,color:t.a,minWidth:120}}>{a.t}</div>
-      <div style={{...sa,fontSize:14,color:t.m,lineHeight:1.5}}>{a.d}</div>
-    </div>)}
-  </div>
-  <div style={{width:280,flexShrink:0,alignSelf:"center",borderRadius:14,overflow:"hidden",border:`1px solid ${t.brd}`}}>
-    <img src={pu("/garmin-cyril-photo.png")} alt="CYRILmp4" style={{width:"100%",height:340,objectFit:"cover",display:"block"}}/>
-  </div>
-</div>},
-
-{title:"Concept",
-r:t=><div>
-  <Tg t={t}>IDÉE CENTRALE</Tg>
-  <Hl t={t} s={{fontSize:34}}>{"Les détails cachés d'une croisière de luxe"}</Hl>
-  <Sh t={t}>{"Cyril mène l'enquête à bord d'un navire PONANT : il cherche, observe, teste et démonte le mythe du luxe pour révéler ce qui le justifie vraiment, geste après geste, détail après détail."}</Sh>
-  <div style={{display:"flex",flexDirection:"column",gap:0,marginTop:22,borderRadius:14,overflow:"hidden",border:`1px solid ${t.brd}`}}>
-    {[
-      {n:"01",t:"La traque des détails",d:"Du quai à la cabine : repérer ce qui se voit et surtout ce qui se cache, ces attentions qu'on ne remarque pas."},
-      {n:"02",t:"Les coulisses",d:"Cuisine, passerelle, équipage : le travail invisible et l'exigence qui se déploient derrière chaque service."},
-      {n:"03",t:"Les preuves du luxe",d:"Matières, savoir-faire, sur-mesure, art de vivre : les marqueurs concrets qui font l'exception PONANT."},
-      {n:"04",t:"Le verdict",d:"Cyril livre son enquête : le vrai luxe se cache-t-il dans les détails ? Une conclusion sincère et incarnée."},
-    ].map((row,i)=><div key={i} style={{display:"grid",gridTemplateColumns:"62px 220px 1fr",gap:0,borderBottom:i<3?`1px solid ${t.brd}`:"none"}}>
-      <div style={{display:"flex",alignItems:"center",justifyContent:"center",background:t.cardAlt}}><span style={{...mo,fontSize:12,fontWeight:800,color:t.a}}>{row.n}</span></div>
-      <div style={{padding:"16px 14px",display:"flex",alignItems:"center"}}><span style={{...sa,fontSize:15,fontWeight:700,color:t.c}}>{row.t}</span></div>
-      <div style={{padding:"16px 14px",display:"flex",alignItems:"center"}}><span style={{...sa,fontSize:14,color:t.m,lineHeight:1.5}}>{row.d}</span></div>
-    </div>)}
-  </div>
-</div>},
-
-{title:"Déroulé vidéo",
-r:t=><div>
-  <Tg t={t}>FORMAT RECOMMANDÉ</Tg>
-  <Hl t={t} s={{fontSize:34}}>Un format hero YouTube + découpes sociales</Hl>
-  <div style={{display:"grid",gridTemplateColumns:"1.1fr .9fr",gap:18,marginTop:20}}>
-    <Wc t={t} s={{marginTop:0,padding:22,border:`1px solid ${t.brd}`}}>
-      <div style={{...mo,fontSize:10,fontWeight:800,letterSpacing:2,color:t.a,marginBottom:10}}>VIDÉO HÉRO</div>
-      <div style={{...sa,fontSize:15,color:t.m,lineHeight:1.6}}>
-        15-25 minutes.<br/>
-        {"Embarquement + promesse de l'enquête détails."}<br/>
-        {"Exploration progressive : cabines, ponts, coulisses, équipage."}<br/>
-        {"Clôture sur le verdict et l'art de vivre PONANT."}
-      </div>
-      <div style={{...mo,fontSize:10,fontWeight:800,letterSpacing:2,color:t.a,marginTop:18,marginBottom:10}}>MOMENTS-CLÉS MARQUE</div>
-      <div style={{...sa,fontSize:14,color:t.m,lineHeight:1.6}}>
-        {"Le navire et ses espaces comme décor permanent."}<br/>
-        {"Gastronomie, suites, expéditions et services au cœur du récit."}<br/>
-        {"Mention naturelle du savoir-faire et de l'esprit PONANT."}
-      </div>
-    </Wc>
-    <Wc t={t} s={{marginTop:0,padding:22,border:`1px solid ${t.brd}`}}>
-      <div style={{...mo,fontSize:10,fontWeight:800,letterSpacing:2,color:t.a,marginBottom:10}}>SOCIAL CUTS</div>
-      <div style={{...sa,fontSize:14,color:t.m,lineHeight:1.6}}>
-        {"Extraits courts (Reels / TikTok / Shorts) :"}<br/>
-        détails insoupçonnés du luxe<br/>
-        coulisses cuisine & passerelle<br/>
-        {"top des attentions cachées"}<br/>
-        la suite, le spa, le pont au lever du jour
-      </div>
-      <div style={{...mo,fontSize:10,fontWeight:800,letterSpacing:2,color:t.a,marginTop:18,marginBottom:10}}>OPTIONS</div>
-      <div style={{...sa,fontSize:14,color:t.m,lineHeight:1.6}}>
-        Découpes sociales additionnelles selon besoins (formats, durées, plateformes).
-      </div>
-    </Wc>
-  </div>
-</div>},
-
-{title:"Activation PONANT",
-r:t=><div>
-  <Tg t={t}>INTÉGRATION MARQUE</Tg>
-  <Hl t={t} s={{fontSize:34}}>PONANT tient un vrai rôle, pas un simple placement.</Hl>
-  <div style={{display:"grid",gridTemplateColumns:"repeat(3,1fr)",gap:12,marginTop:22}}>
-    {[
-      {t:"Rôle éditorial",d:"La marque cadre l'enquête : le navire, l'itinéraire d'exception, les détails à débusquer."},
-      {t:"Rôle expérience",d:"Gastronomie, suites, expéditions, art de vivre et service deviennent les séquences du film."},
-      {t:"Rôle conversation",d:"La communauté réagit en commentaires et prolonge la discussion."},
-    ].map((x,i)=><div key={i} style={{padding:"20px 16px",borderRadius:12,background:t.th,border:`1px solid ${t.brd}`}}>
-      <div style={{...se,fontSize:18,fontWeight:800,color:t.thT,marginBottom:8,lineHeight:1.2}}>{x.t}</div>
-      <div style={{...sa,fontSize:14,color:t.thT,opacity:.9,lineHeight:1.55}}>{x.d}</div>
-    </div>)}
-  </div>
-  <div style={{marginTop:16,padding:"14px 16px",borderRadius:10,background:t.card,border:`1px solid ${t.brd}`}}>
-    <span style={{...mo,fontSize:10,fontWeight:800,letterSpacing:2,color:t.a}}>OBJECTIF</span>
-    <div style={{...sa,fontSize:14.5,color:t.m,lineHeight:1.55,marginTop:6}}>Rendre le luxe PONANT désirable et tangible aux yeux d'une audience plus jeune, en montrant l'exception de l'intérieur.</div>
-  </div>
-</div>},
-
-{title:"Ce que gagne PONANT",
-r:t=><div>
-  <Tg t={t}>BÉNÉFICES</Tg>
-  <Hl t={t} s={{fontSize:34}}>Pourquoi cette idée est intéressante pour PONANT</Hl>
-  <Th t={t} s={{marginTop:14,marginBottom:18,padding:"18px 22px",fontSize:15,lineHeight:1.55}}>
-    {"Adresser une cible plus jeune : travailler la notoriété et la désirabilité de PONANT auprès d'une audience qui n'imagine pas encore une croisière d'exception."}
-  </Th>
-  <div style={{display:"grid",gridTemplateColumns:"1fr 1fr",gap:14,marginTop:0}}>
-    {[
-      "Un concept fort, curieux et immédiatement compréhensible.",
-      "Un territoire premium et positif, fidèle à l'image PONANT.",
-      "Une mise en valeur du savoir-faire et de l'art de vivre PONANT.",
-      "Un pont naturel entre notoriété, désirabilité et considération.",
-    ].map((txt,i)=><div key={i} style={{display:"flex",gap:10,padding:"14px 14px",borderRadius:10,background:t.card,border:`1px solid ${t.brd}`}}>
-      <span style={{...mo,fontSize:11,fontWeight:800,color:t.a,marginTop:2}}>{String(i+1).padStart(2,"0")}</span>
-      <span style={{...sa,fontSize:14,color:t.m,lineHeight:1.5}}>{txt}</span>
-    </div>)}
-  </div>
-</div>},
-
-{title:"Timeline",
-r:(t,back)=><div>
-  <Tg t={t}>TIMELINE</Tg>
-  <Hl t={t} s={{fontSize:34}}>Prochaines étapes</Hl>
-  <div style={{marginTop:24,borderRadius:14,overflow:"hidden",border:`1px solid ${t.brd}`}}>
-    {[
-      "Call de cadrage × PONANT",
-      "Repérage navire & itinéraire (TBC)",
-      "Tournage enquête immersive à bord (TBC)",
-    ]    .map((s,i,arr)=>(
-    <div key={i} style={{display:"flex",gap:12,padding:"16px 20px",background:i%2?t.card:t.bg,borderBottom:i<arr.length-1?`1px solid ${t.brd}`:"none"}}>
-      <span style={{...sa,fontSize:16,color:t.c,lineHeight:1.5}}>{s}</span>
-    </div>))}
-  </div>
-  <div style={{textAlign:"center",marginTop:28}}>{back&&<button onClick={back} style={{background:t.nav,color:t.navT,...sa,fontSize:14,fontWeight:600,padding:"12px 32px",borderRadius:10,border:"none",cursor:"pointer"}}>← Retour à l'accueil</button>}</div>
-</div>},
-];
-
-// ═══════════════════════════════════════════════════════════════════════════════
 // WHITE DESERT × CYRILMP4  -  LUXURY ANTARCTICA IDEA PITCH (EN)  -  7 SLIDES
 // ═══════════════════════════════════════════════════════════════════════════════
 const SWhiteDesert = [
@@ -3480,7 +3308,7 @@ const SFGCMarmiton = createSFGCMarmiton({
 // ═══════════════════════════════════════════════════════════════════════════════
 // DATA + META
 // ═══════════════════════════════════════════════════════════════════════════════
-const ALL = { case1:S1, farposition:SFarPositionnement, farposition2:SFarPositionnement2, farposition3:SFarPositionnement3, sponsors2027:SSponsors2027, sponsors2027fgc:SSponsors2027Fgc, sponsors2027toinelag:SSponsors2027Toinelag, farmarques:SFarMarques, stratcom:SStratCom, farroster:SFarRoster, case2:S2, grandjd:SGrandJd, grandjd2:SGrandJd2, bouseuh:SBouseuh, unchained:SUnchained, shopify:SS, rode:SR, fastgoodcuisine:SFGC, fgcmarque:SFGCMarque, fgcpicard:SFGCPicard, fgcdeliveroo:SFgcDeliveroo, fgcmarmiton:SFGCMarmiton, otacospepe:SOtacosPepe, toinelag:SToinelag, toinelagplaydoh:SToinelagPlayDoh, toinelagikea:SToinelagIkea, cyrilclubmed:SCyrilClubMed, cyrilslip:SCyrilSlip, ponant:SPonant, whitedesert:SWhiteDesert, orientexpress:SOrientExpress, belmond:SBelmond, cyrilmp4:SCyril, garmin:SGarmin, edf:SEdf, profil:SProfil };
+const ALL = { case1:S1, farposition:SFarPositionnement, farposition2:SFarPositionnement2, farposition3:SFarPositionnement3, sponsors2027:SSponsors2027, sponsors2027fgc:SSponsors2027Fgc, sponsors2027toinelag:SSponsors2027Toinelag, farmarques:SFarMarques, stratcom:SStratCom, farroster:SFarRoster, case2:S2, grandjd:SGrandJd, grandjd2:SGrandJd2, bouseuh:SBouseuh, unchained:SUnchained, shopify:SS, rode:SR, fastgoodcuisine:SFGC, fgcmarque:SFGCMarque, fgcpicard:SFGCPicard, fgcdeliveroo:SFgcDeliveroo, fgcmarmiton:SFGCMarmiton, otacospepe:SOtacosPepe, toinelag:SToinelag, toinelagplaydoh:SToinelagPlayDoh, toinelagikea:SToinelagIkea, cyrilclubmed:SCyrilClubMed, cyrilslip:SCyrilSlip, whitedesert:SWhiteDesert, orientexpress:SOrientExpress, belmond:SBelmond, cyrilmp4:SCyril, garmin:SGarmin, edf:SEdf, profil:SProfil };
 /** Decks accessibles uniquement via lien partagé (#clé/mdp), pas depuis l'accueil. */
 const SHARE_ONLY_DECKS = new Set(["farposition3"]);
 
@@ -3503,6 +3331,7 @@ const META = {
   sponsors2027toinelag:{l:"FAR · TOINELAG 2027",s:"YouTube · Gaming / +  ·  atelier interne  ·  8 slides",tag:"ATELIER",card:"sponsors2027toinelag"},
   stratcom:{l:"FAR · Stratégie commerciale",s:"Filet commercial, 3 layers, marques & talents  -  12 slides",tag:"COMMERCIAL",card:"dark"},
   farroster:{l:"FAR · Agence & Roster",s:"Présentation générique agence et créateurs",tag:"ROSTER",card:"dark"},
+  "groupe-la-porte":{l:"Groupe La Porte",s:"Le groupe, les chaînes et leur audience YouTube · 7 slides",tag:"GROUPE",card:"dark"},
   case2:{l:"Cas Pratique 2",s:"Pitch créateur & marques  -  Le Bouseuh",tag:"PITCH",card:"light"},
   grandjd:{l:"Le Grand JD × FAR",s:"Prospection créateur · apport d'affaires · 10 slides",tag:"PROSPECTION",card:"grandjd"},
   grandjd2:{l:"Le Grand JD × FAR · V2",s:"Prospection créateur · besoins, preuves & remplissage · 17 slides",tag:"PROSPECTION",card:"grandjd2"},
@@ -3530,6 +3359,7 @@ const META = {
   "cyril-mp4-banques":{l:"CYRILmp4 × Banques",s:"Créateur & entrepreneur  ·  11 slides",tag:"PARTENARIAT",card:"cyrilbanques"},
   "toinelag-bouygues-kids-watch":{l:"Toinelag × Bouygues Telecom",s:"Kids Watch · pièce secrète · 8 slides",tag:"PITCH IDÉE",card:"toinelagbouygues"},
   "toinelag-sfr-kids-watch":{l:"Toinelag × SFR",s:"Kids Watch Plus · pièce secrète · 7 slides",tag:"PITCH IDÉE",card:"toinelagsfr"},
+  "toinelag-oralb":{l:"Toinelag × Oral-B",s:"Vidéo dédiée · iO Kids Disney Angel · 1 slide",tag:"BOARD",card:"toinelag"},
   garmin:{l:"Garmin × CYRILmp4",s:"Sport connecté, GPS & aventures MP4",tag:"ACTIVATION",card:"garmin"},
   edf:{l:"EDF × CYRILmp4",s:"Le Grand Tour S2  -  « On marche sur un réacteur nucléaire »",tag:"ACTIVATION",card:"edf"},
   profil:{l:"Mon profil",s:"CV · parcours, compétences & expériences",tag:"CV",card:"dark"},
@@ -4887,6 +4717,7 @@ const HOME_CARD_VIS = {
   farmarques: { logo: "far" },
   stratcom: { logo: "far" },
   farroster: { logo: "far" },
+  "groupe-la-porte": { img: "/cyrilmp4.webp", imgW: 80, imgType: "photo" },
   sponsors2027: { img: "/cyrilmp4.webp", imgW: 80, imgType: "photo" },
   sponsors2027fgc: { img: "/fgc.webp", imgW: 72, imgType: "photo" },
   sponsors2027toinelag: { img: "/toinelag.webp", imgW: 72, imgType: "photo" },
@@ -4908,6 +4739,7 @@ const HOME_CARD_VIS = {
   toinelagikea: { img: "/toinelag-avatar.png", imgW: 78 },
   "toinelag-bouygues-kids-watch": { img: "/toinelag-avatar.png", imgW: 78, imgType: "photo" },
   "toinelag-sfr-kids-watch": { img: "/toinelag-avatar.png", imgW: 78, imgType: "photo" },
+  "toinelag-oralb": { img: "/toinelag-avatar.png", imgW: 78, imgType: "photo" },
   cyrilclubmed: { img: "/cyrilmp4.png", imgW: 80, imgType: "photo" },
   cyrilslip: { img: "/slip-francais-logo.png", imgW: 72 },
   ponant: { img: "/cyrilmp4.png", imgW: 80, imgType: "photo" },
@@ -4931,7 +4763,7 @@ const HOME_FOLDERS = [
     accent: "#FFAA00",
     text: "#F8F6F1",
     showFarMark: true,
-    decks: ["sponsors2027", "sponsors2027fgc", "sponsors2027toinelag", "farposition2", "farposition", "farmarques", "stratcom", "farroster"],
+    decks: ["groupe-la-porte", "sponsors2027", "sponsors2027fgc", "sponsors2027toinelag", "farposition2", "farposition", "farmarques", "stratcom", "farroster"],
   },
   {
     id: "cyril",
@@ -4965,7 +4797,7 @@ const HOME_FOLDERS = [
     accent: "#FFE14A",
     text: "#FFFFFF",
     photo: "/toinelag-avatar.png",
-    decks: ["toinelag-sfr-kids-watch", "toinelag-bouygues-kids-watch", "toinelag", "toinelagplaydoh", "toinelagikea"],
+    decks: ["toinelag-oralb", "toinelag-sfr-kids-watch", "toinelag-bouygues-kids-watch", "toinelag", "toinelagplaydoh", "toinelagikea"],
   },
   {
     id: "pitch",

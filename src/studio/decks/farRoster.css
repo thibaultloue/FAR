@@ -27,7 +27,7 @@
   font-display: swap;
 }
 
-[data-deck="far-roster"] {
+[data-deck="far-roster"] , [data-deck="laporte-cyril"] {
   --ink: #14191f;
   --paper: #f7f3ee;
   --muted: #66707a;
@@ -42,18 +42,18 @@
   font-synthesis: none;
   -webkit-font-smoothing: antialiased;
 }
-[data-deck="far-roster"] *,
-[data-deck="far-roster"] *::before,
-[data-deck="far-roster"] *::after { box-sizing: border-box; }
-[data-deck="far-roster"] :is(h1, h2, p, figure, ul, li) { margin: 0; }
-[data-deck="far-roster"] :is(h1, h2, strong) {
+[data-deck="far-roster"] *, [data-deck="laporte-cyril"] *,
+[data-deck="far-roster"] *::before, [data-deck="laporte-cyril"] *::before,
+[data-deck="far-roster"] *::after , [data-deck="laporte-cyril"] *::after { box-sizing: border-box; }
+[data-deck="far-roster"] :is(h1, h2, p, figure, ul, li) , [data-deck="laporte-cyril"] :is(h1, h2, p, figure, ul, li) { margin: 0; }
+[data-deck="far-roster"] :is(h1, h2, strong) , [data-deck="laporte-cyril"] :is(h1, h2, strong) {
   font-weight: 800;
   letter-spacing: -0.03em;
 }
-[data-deck="far-roster"] ul { list-style: none; padding: 0; }
-[data-deck="far-roster"] img { display: block; }
+[data-deck="far-roster"] ul , [data-deck="laporte-cyril"] ul { list-style: none; padding: 0; }
+[data-deck="far-roster"] img , [data-deck="laporte-cyril"] img { display: block; }
 
-[data-deck="far-roster"] .fr-slide {
+[data-deck="far-roster"] .fr-slide , [data-deck="laporte-cyril"] .fr-slide {
   width: 1360px;
   height: 765px;
   position: relative;
@@ -61,24 +61,24 @@
   background: var(--paper);
   color: var(--ink);
 }
-.far-studio-canvas [data-deck="far-roster"] .fr-slide {
+.far-studio-canvas [data-deck="far-roster"] .fr-slide , .far-studio-canvas [data-deck="laporte-cyril"] .fr-slide {
   transform: scale(var(--fs-u));
   transform-origin: top left;
 }
-[data-deck="far-roster"] .fr-in { width: 1360px; height: 765px; position: relative; }
-[data-deck="far-roster"] .fr-kicker {
+[data-deck="far-roster"] .fr-in , [data-deck="laporte-cyril"] .fr-in { width: 1360px; height: 765px; position: relative; }
+[data-deck="far-roster"] .fr-kicker , [data-deck="laporte-cyril"] .fr-kicker {
   color: var(--gold);
   font-size: 13px;
   font-weight: 800;
   letter-spacing: 0.14em;
   text-transform: uppercase;
 }
-[data-deck="far-roster"] h1 {
+[data-deck="far-roster"] h1 , [data-deck="laporte-cyril"] h1 {
   font-size: 48px;
   line-height: 1.02;
 }
 
-[data-deck="far-roster"] .fr-cover {
+[data-deck="far-roster"] .fr-cover , [data-deck="laporte-cyril"] .fr-cover {
   height: 765px;
   display: flex;
   flex-direction: column;
@@ -88,59 +88,59 @@
   padding: 48px 120px;
   gap: 18px;
 }
-[data-deck="far-roster"] .fr-cover h1 { max-width: 980px; }
-[data-deck="far-roster"] .fr-lead {
+[data-deck="far-roster"] .fr-cover h1 , [data-deck="laporte-cyril"] .fr-cover h1 { max-width: 980px; }
+[data-deck="far-roster"] .fr-lead , [data-deck="laporte-cyril"] .fr-lead {
   max-width: 760px;
   color: var(--muted);
   font-size: 22px;
   line-height: 1.4;
 }
-[data-deck="far-roster"] .fr-tag {
+[data-deck="far-roster"] .fr-tag , [data-deck="laporte-cyril"] .fr-tag {
   color: var(--gold);
   font-size: 26px;
   font-weight: 800;
   letter-spacing: -0.03em;
 }
-[data-deck="far-roster"] .fr-foot {
+[data-deck="far-roster"] .fr-foot , [data-deck="laporte-cyril"] .fr-foot {
   color: var(--muted);
   font-size: 15px;
   letter-spacing: 0.04em;
 }
 
-[data-deck="far-roster"] .fr-page {
+[data-deck="far-roster"] .fr-page , [data-deck="laporte-cyril"] .fr-page {
   height: 765px;
   display: flex;
   flex-direction: column;
   padding: 40px 56px 36px;
 }
-[data-deck="far-roster"] .fr-page h1 { margin-top: 10px; }
-[data-deck="far-roster"] .fr-page > .fr-lead {
+[data-deck="far-roster"] .fr-page h1 , [data-deck="laporte-cyril"] .fr-page h1 { margin-top: 10px; }
+[data-deck="far-roster"] .fr-page > .fr-lead , [data-deck="laporte-cyril"] .fr-page > .fr-lead {
   margin-top: 10px;
   font-size: 18px;
   max-width: 920px;
 }
 
-[data-deck="far-roster"] .fr-agency-top {
+[data-deck="far-roster"] .fr-agency-top , [data-deck="laporte-cyril"] .fr-agency-top {
   display: grid;
   grid-template-columns: 1fr 220px;
   gap: 28px;
   margin-top: 14px;
   align-items: center;
 }
-[data-deck="far-roster"] .fr-agency-top h1 { font-size: 40px; margin-bottom: 12px; }
-[data-deck="far-roster"] .fr-agency-top p {
+[data-deck="far-roster"] .fr-agency-top h1 , [data-deck="laporte-cyril"] .fr-agency-top h1 { font-size: 40px; margin-bottom: 12px; }
+[data-deck="far-roster"] .fr-agency-top p , [data-deck="laporte-cyril"] .fr-agency-top p {
   color: var(--muted);
   font-size: 15px;
   line-height: 1.4;
 }
-[data-deck="far-roster"] .fr-agency-top p + p { margin-top: 8px; }
-[data-deck="far-roster"] .fr-agency-top img {
+[data-deck="far-roster"] .fr-agency-top p + p , [data-deck="laporte-cyril"] .fr-agency-top p + p { margin-top: 8px; }
+[data-deck="far-roster"] .fr-agency-top img , [data-deck="laporte-cyril"] .fr-agency-top img {
   width: 220px;
   height: 250px;
   object-fit: cover;
   border-radius: 16px;
 }
-[data-deck="far-roster"] .fr-group {
+[data-deck="far-roster"] .fr-group , [data-deck="laporte-cyril"] .fr-group {
   align-self: center;
   margin-top: 18px;
   padding: 10px 22px;
@@ -150,38 +150,38 @@
   font-size: 16px;
   font-weight: 800;
 }
-[data-deck="far-roster"] .fr-group span {
+[data-deck="far-roster"] .fr-group span , [data-deck="laporte-cyril"] .fr-group span {
   margin-left: 10px;
   color: rgba(255, 255, 255, 0.7);
   font-size: 13px;
   font-weight: 500;
 }
-[data-deck="far-roster"] .fr-entities {
+[data-deck="far-roster"] .fr-entities , [data-deck="laporte-cyril"] .fr-entities {
   display: grid;
   grid-template-columns: repeat(5, 1fr);
   gap: 12px;
   margin-top: 14px;
 }
-[data-deck="far-roster"] .fr-entities article {
+[data-deck="far-roster"] .fr-entities article , [data-deck="laporte-cyril"] .fr-entities article {
   min-height: 132px;
   padding: 14px 14px 12px;
   border-radius: 12px;
   background: #1a1a1a;
   color: rgba(255, 255, 255, 0.72);
 }
-[data-deck="far-roster"] .fr-entities h2 {
+[data-deck="far-roster"] .fr-entities h2 , [data-deck="laporte-cyril"] .fr-entities h2 {
   color: #fff;
   font-size: 15px;
   line-height: 1.2;
   margin-bottom: 8px;
 }
-[data-deck="far-roster"] .fr-entities p { font-size: 13px; line-height: 1.35; }
-[data-deck="far-roster"] .fr-entities .is-on {
+[data-deck="far-roster"] .fr-entities p , [data-deck="laporte-cyril"] .fr-entities p { font-size: 13px; line-height: 1.35; }
+[data-deck="far-roster"] .fr-entities .is-on , [data-deck="laporte-cyril"] .fr-entities .is-on {
   outline: 3px solid #fff;
 }
-[data-deck="far-roster"] .fr-entities .is-on h2 { color: #ffaa00; }
+[data-deck="far-roster"] .fr-entities .is-on h2 , [data-deck="laporte-cyril"] .fr-entities .is-on h2 { color: #ffaa00; }
 
-[data-deck="far-roster"] .fr-roster {
+[data-deck="far-roster"] .fr-roster , [data-deck="laporte-cyril"] .fr-roster {
   flex: 1;
   display: grid;
   grid-template-columns: repeat(3, 1fr);
@@ -190,7 +190,7 @@
   margin-top: 22px;
   min-height: 0;
 }
-[data-deck="far-roster"] .fr-roster article {
+[data-deck="far-roster"] .fr-roster article , [data-deck="laporte-cyril"] .fr-roster article {
   display: grid;
   grid-template-columns: 92px 1fr;
   gap: 14px;
@@ -201,46 +201,46 @@
   color: #fff;
   min-height: 0;
 }
-[data-deck="far-roster"] .fr-roster img {
+[data-deck="far-roster"] .fr-roster img , [data-deck="laporte-cyril"] .fr-roster img {
   width: 92px;
   height: 92px;
   object-fit: cover;
   border-radius: 50%;
   border: 3px solid var(--cacc);
 }
-[data-deck="far-roster"] .fr-roster h2 { font-size: 20px; margin-bottom: 6px; }
-[data-deck="far-roster"] .fr-roster p {
+[data-deck="far-roster"] .fr-roster h2 , [data-deck="laporte-cyril"] .fr-roster h2 { font-size: 20px; margin-bottom: 6px; }
+[data-deck="far-roster"] .fr-roster p , [data-deck="laporte-cyril"] .fr-roster p {
   display: flex;
   justify-content: space-between;
   gap: 8px;
   font-size: 13px;
 }
-[data-deck="far-roster"] .fr-roster span {
+[data-deck="far-roster"] .fr-roster span , [data-deck="laporte-cyril"] .fr-roster span {
   color: var(--cacc);
   font-size: 11px;
   font-weight: 800;
   letter-spacing: 0.06em;
   text-transform: uppercase;
 }
-[data-deck="far-roster"] .fr-roster strong { font-size: 14px; }
+[data-deck="far-roster"] .fr-roster strong , [data-deck="laporte-cyril"] .fr-roster strong { font-size: 14px; }
 
-[data-deck="far-roster"] .fr-profile {
+[data-deck="far-roster"] .fr-profile , [data-deck="laporte-cyril"] .fr-profile {
   display: grid;
   grid-template-columns: 420px 1fr;
   height: 765px;
 }
-[data-deck="far-roster"] .fr-profile figure {
+[data-deck="far-roster"] .fr-profile figure , [data-deck="laporte-cyril"] .fr-profile figure {
   height: 765px;
   overflow: hidden;
   background: var(--cbg);
 }
-[data-deck="far-roster"] .fr-profile figure img {
+[data-deck="far-roster"] .fr-profile figure img , [data-deck="laporte-cyril"] .fr-profile figure img {
   width: 100%;
   height: 100%;
   object-fit: cover;
   object-position: center 20%;
 }
-[data-deck="far-roster"] .fr-profile-copy {
+[data-deck="far-roster"] .fr-profile-copy , [data-deck="laporte-cyril"] .fr-profile-copy {
   display: flex;
   flex-direction: column;
   min-width: 0;
@@ -248,10 +248,10 @@
   background: var(--cbg);
   color: #fff;
 }
-[data-deck="far-roster"] .fr-profile .fr-kicker { color: var(--cacc); }
-[data-deck="far-roster"] .fr-profile h1 { margin-top: 8px; font-size: 40px; color: #fff; }
-[data-deck="far-roster"] .fr-chips { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 12px; }
-[data-deck="far-roster"] .fr-chips span {
+[data-deck="far-roster"] .fr-profile .fr-kicker , [data-deck="laporte-cyril"] .fr-profile .fr-kicker { color: var(--cacc); }
+[data-deck="far-roster"] .fr-profile h1 , [data-deck="laporte-cyril"] .fr-profile h1 { margin-top: 8px; font-size: 40px; color: #fff; }
+[data-deck="far-roster"] .fr-chips , [data-deck="laporte-cyril"] .fr-chips { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 12px; }
+[data-deck="far-roster"] .fr-chips span , [data-deck="laporte-cyril"] .fr-chips span {
   padding: 4px 10px;
   border-radius: 999px;
   background: var(--cacc);
@@ -261,13 +261,13 @@
   letter-spacing: 0.08em;
   text-transform: uppercase;
 }
-[data-deck="far-roster"] .fr-profile .fr-desc {
+[data-deck="far-roster"] .fr-profile .fr-desc , [data-deck="laporte-cyril"] .fr-profile .fr-desc {
   margin-top: 12px;
   color: rgba(255, 255, 255, 0.82);
   font-size: 15px;
   line-height: 1.4;
 }
-[data-deck="far-roster"] .fr-profile .fr-stats {
+[data-deck="far-roster"] .fr-profile .fr-stats , [data-deck="laporte-cyril"] .fr-profile .fr-stats {
   display: flex;
   gap: 18px;
   margin-top: 14px;
@@ -275,41 +275,41 @@
   border-top: 1px solid rgba(255, 255, 255, 0.22);
   border-bottom: 1px solid rgba(255, 255, 255, 0.22);
 }
-[data-deck="far-roster"] .fr-stats div { flex: 1; min-width: 0; }
-[data-deck="far-roster"] .fr-profile .fr-stats p {
+[data-deck="far-roster"] .fr-stats div , [data-deck="laporte-cyril"] .fr-stats div { flex: 1; min-width: 0; }
+[data-deck="far-roster"] .fr-profile .fr-stats p , [data-deck="laporte-cyril"] .fr-profile .fr-stats p {
   color: var(--cacc);
   font-size: 12px;
   font-weight: 800;
   letter-spacing: 0.08em;
   text-transform: uppercase;
 }
-[data-deck="far-roster"] .fr-profile .fr-stats strong {
+[data-deck="far-roster"] .fr-profile .fr-stats strong , [data-deck="laporte-cyril"] .fr-profile .fr-stats strong {
   display: block;
   margin-top: 4px;
   font-size: 32px;
   line-height: 1;
   color: #fff;
 }
-[data-deck="far-roster"] .fr-profile .fr-stats span {
+[data-deck="far-roster"] .fr-profile .fr-stats span , [data-deck="laporte-cyril"] .fr-profile .fr-stats span {
   display: block;
   margin-top: 4px;
   color: rgba(255, 255, 255, 0.72);
   font-size: 13px;
 }
-[data-deck="far-roster"] .fr-collabs {
+[data-deck="far-roster"] .fr-collabs , [data-deck="laporte-cyril"] .fr-collabs {
   display: grid;
   grid-template-columns: 1fr;
   gap: 4px;
   margin-top: 12px;
 }
-[data-deck="far-roster"] .fr-profile .fr-collabs li {
+[data-deck="far-roster"] .fr-profile .fr-collabs li , [data-deck="laporte-cyril"] .fr-profile .fr-collabs li {
   color: rgba(255, 255, 255, 0.86);
   font-size: 13px;
   line-height: 1.35;
   padding-left: 14px;
   position: relative;
 }
-[data-deck="far-roster"] .fr-collabs li::before {
+[data-deck="far-roster"] .fr-collabs li::before , [data-deck="laporte-cyril"] .fr-collabs li::before {
   content: "";
   position: absolute;
   left: 0;
@@ -319,20 +319,21 @@
   border-radius: 50%;
   background: var(--cacc);
 }
-[data-deck="far-roster"] .fr-videos {
+[data-deck="far-roster"] .fr-videos , [data-deck="laporte-cyril"] .fr-videos {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   gap: 12px;
   margin-top: auto;
   padding-top: 14px;
 }
-[data-deck="far-roster"] .fr-videos img {
+[data-deck="laporte-cyril"] .fr-videos { margin-bottom: 28px; }
+[data-deck="far-roster"] .fr-videos img , [data-deck="laporte-cyril"] .fr-videos img {
   width: 100%;
   aspect-ratio: 16 / 9;
   object-fit: cover;
   border-radius: 10px;
 }
-[data-deck="far-roster"] .fr-profile .fr-videos p {
+[data-deck="far-roster"] .fr-profile .fr-videos p , [data-deck="laporte-cyril"] .fr-profile .fr-videos p {
   margin-top: 6px;
   color: var(--cacc);
   font-size: 11px;
@@ -340,10 +341,308 @@
   letter-spacing: 0.08em;
   text-transform: uppercase;
 }
-[data-deck="far-roster"] .fr-profile .fr-videos h2 {
+[data-deck="laporte-cyril"] .fr-asof {
+  margin-top: 8px;
+  font-size: 11px;
+  letter-spacing: 0.01em;
+  line-height: 1.35;
+}
+[data-deck="laporte-cyril"] .fr-profile .fr-asof { color: rgba(255, 255, 255, 0.55); }
+[data-deck="laporte-cyril"] .fr-cover .fr-asof { color: var(--muted); max-width: 720px; }
+
+/* Même retrait sur les quatre côtés. Les visuels restent entiers. */
+[data-deck="laporte-cyril"] .fr-cover {
+  box-sizing: border-box;
+  padding: 56px;
+  gap: 22px;
+}
+[data-deck="laporte-cyril"] .fr-page {
+  display: grid;
+  grid-template-columns: 1fr 420px;
+  grid-template-rows: none;
+  align-items: stretch;
+  box-sizing: border-box;
+  height: 765px;
+  padding: 0;
+  gap: 0;
+}
+[data-deck="laporte-cyril"] .fr-group-copy {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 26px;
+  min-width: 0;
+  height: 765px;
+  padding: 28px 26px 24px 32px;
+}
+[data-deck="laporte-cyril"] .fr-group-bottom {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+}
+[data-deck="laporte-cyril"] .fr-group-intro {
+  align-self: stretch;
+  width: 100%;
+  text-align: left;
+}
+[data-deck="laporte-cyril"] .fr-group-intro h1 {
+  margin-top: 8px;
+  margin-bottom: 12px;
+  font-size: 40px;
+}
+[data-deck="laporte-cyril"] .fr-group-intro p {
+  color: var(--muted);
+  font-size: 15px;
+  line-height: 1.35;
+}
+[data-deck="laporte-cyril"] .fr-group-intro .fr-kicker { color: var(--gold); }
+[data-deck="laporte-cyril"] .fr-group-intro p + p { margin-top: 8px; }
+[data-deck="laporte-cyril"] .fr-page > figure {
+  height: 765px;
+  margin: 0;
+  overflow: hidden;
+}
+[data-deck="laporte-cyril"] .fr-page > figure img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 32%;
+}
+[data-deck="laporte-cyril"] .fr-group { margin-top: 0; position: relative; z-index: 1; }
+[data-deck="laporte-cyril"] .fr-links {
+  --gap: 8px;
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: var(--gap);
+  align-self: stretch;
+  width: 100%;
+  height: 52px;
+  margin-top: -1px;
+}
+[data-deck="laporte-cyril"] .fr-stem {
+  position: absolute;
+  left: 50%;
+  top: 0;
+  width: 3px;
+  height: 22px;
+  margin-left: -1.5px;
+  background: #14191f;
+}
+[data-deck="laporte-cyril"] .fr-rail {
+  position: absolute;
+  top: 22px;
+  left: calc((100% - 5 * var(--gap)) / 12);
+  right: calc((100% - 5 * var(--gap)) / 12);
+  height: 3px;
+  background: #14191f;
+}
+[data-deck="laporte-cyril"] .fr-stem::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  top: 16px;
+  width: 9px;
+  height: 9px;
+  margin-left: -4.5px;
+  border-radius: 50%;
+  background: #14191f;
+}
+[data-deck="laporte-cyril"] .fr-drop { position: relative; }
+[data-deck="laporte-cyril"] .fr-drop::before {
+  content: "";
+  position: absolute;
+  left: 50%;
+  top: 22px;
+  bottom: 8px;
+  width: 3px;
+  margin-left: -1.5px;
+  background: #14191f;
+}
+[data-deck="laporte-cyril"] .fr-drop::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  bottom: 0;
+  transform: translateX(-50%);
+  border-left: 6px solid transparent;
+  border-right: 6px solid transparent;
+  border-top: 8px solid #14191f;
+}
+[data-deck="laporte-cyril"] .fr-drop.is-next::before { background: #c4920a; }
+[data-deck="laporte-cyril"] .fr-drop.is-next::after { border-top-color: #c4920a; }
+[data-deck="laporte-cyril"] .fr-entities {
+  align-self: stretch;
+  width: 100%;
+  margin-top: 8px;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 8px;
+}
+[data-deck="laporte-cyril"] .fr-entities article {
+  min-height: 0;
+  padding: 12px 10px 12px;
+}
+[data-deck="laporte-cyril"] .fr-entities h2 { font-size: 14px; }
+[data-deck="laporte-cyril"] .fr-entities p { font-size: 12px; }
+[data-deck="laporte-cyril"] .fr-entities .is-next {
+  background: #12382C;
+  outline: 3px solid #F2C14E;
+}
+[data-deck="laporte-cyril"] .fr-entities .is-next h2 { color: #F2C14E; }
+[data-deck="laporte-cyril"] .fr-entities .fr-conf {
+  margin-bottom: 6px;
+  color: #F2C14E;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+[data-deck="laporte-cyril"] .fr-launch {
+  margin-top: 40px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+[data-deck="laporte-cyril"] .fr-launch p {
+  color: #fff;
+  font-size: 32px;
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  line-height: 1.15;
+}
+[data-deck="laporte-cyril"] .fr-launch strong {
+  margin-top: 18px;
+  color: var(--cacc);
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+[data-deck="laporte-cyril"] .fr-launch span {
+  color: #fff;
+  font-size: 40px;
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  line-height: 1.1;
+}
+
+[data-deck="far-roster"] .fr-profile .fr-videos h2 , [data-deck="laporte-cyril"] .fr-profile .fr-videos h2 {
   margin-top: 2px;
   font-size: 13px;
   line-height: 1.3;
   letter-spacing: -0.02em;
   color: #fff;
+}
+
+[data-deck="laporte-cyril"] .fr-audience .fr-profile-copy {
+  height: 765px;
+  justify-content: center;
+}
+[data-deck="laporte-cyril"] .fr-aud-note {
+  margin-top: 20px;
+  color: rgba(255, 255, 255, 0.48);
+  font-size: 12px;
+}
+[data-deck="laporte-cyril"] .fr-aud-lead {
+  margin-top: 8px;
+  max-width: none;
+  color: rgba(255, 255, 255, 0.78);
+  font-size: 15px;
+  line-height: 1.35;
+}
+[data-deck="laporte-cyril"] .fr-aud-cols {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+  margin-top: 22px;
+}
+[data-deck="laporte-cyril"] .fr-aud-cols article {
+  min-width: 0;
+  padding-left: 16px;
+  border-left: 1px solid rgba(255, 255, 255, 0.18);
+}
+[data-deck="laporte-cyril"] .fr-aud-cols article:first-child { padding-left: 0; border-left: 0; }
+[data-deck="laporte-cyril"] .fr-aud-when {
+  color: var(--cacc);
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+[data-deck="laporte-cyril"] .fr-aud-range {
+  margin-top: 2px;
+  color: rgba(255, 255, 255, 0.55);
+  font-size: 12px;
+}
+[data-deck="laporte-cyril"] .fr-aud-k {
+  margin-top: 16px;
+  margin-bottom: 6px;
+  color: var(--cacc);
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+[data-deck="laporte-cyril"] .fr-aud-split {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  align-items: flex-end;
+}
+[data-deck="laporte-cyril"] .fr-aud-split span {
+  color: rgba(255, 255, 255, 0.62);
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+[data-deck="laporte-cyril"] .fr-aud-split strong {
+  display: block;
+  margin-top: 2px;
+  color: #fff;
+  font-size: 26px;
+  letter-spacing: -0.04em;
+  line-height: 1;
+}
+[data-deck="laporte-cyril"] .fr-aud-split div:first-child strong { color: var(--cacc); }
+[data-deck="laporte-cyril"] .fr-aud-gbar,
+[data-deck="laporte-cyril"] .fr-aud-agebar {
+  display: flex;
+  height: 8px;
+  margin-top: 8px;
+  gap: 3px;
+}
+[data-deck="laporte-cyril"] .fr-aud-gbar i,
+[data-deck="laporte-cyril"] .fr-aud-agebar i { border-radius: 99px; }
+[data-deck="laporte-cyril"] .fr-aud-gbar i.is-h { background: var(--cacc); }
+[data-deck="laporte-cyril"] .fr-aud-gbar i.is-f { background: rgba(255, 255, 255, 0.82); }
+[data-deck="laporte-cyril"] .fr-aud-gbar i.is-x { background: rgba(255, 255, 255, 0.28); }
+[data-deck="laporte-cyril"] .fr-aud-agebar i { background: rgba(255, 255, 255, 0.28); }
+[data-deck="laporte-cyril"] .fr-aud-agebar i:nth-child(2),
+[data-deck="laporte-cyril"] .fr-aud-agebar i:nth-child(4) { background: rgba(255, 255, 255, 0.62); }
+[data-deck="laporte-cyril"] .fr-aud-agebar i.is-core { background: var(--cacc); }
+[data-deck="laporte-cyril"] .fr-aud-core {
+  margin-top: 8px;
+  color: #fff;
+  font-size: 14px;
+}
+[data-deck="laporte-cyril"] .fr-aud-core b { color: var(--cacc); }
+[data-deck="laporte-cyril"] .fr-aud-next {
+  margin-top: 2px;
+  color: rgba(255, 255, 255, 0.7);
+  font-size: 12px;
+}
+[data-deck="laporte-cyril"] .fr-aud-geo li {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  color: rgba(255, 255, 255, 0.78);
+  font-size: 13px;
+  line-height: 1.45;
+}
+[data-deck="laporte-cyril"] .fr-aud-geo li:first-child {
+  color: #fff;
+  font-size: 15px;
+  font-weight: 800;
 }

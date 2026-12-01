@@ -3,6 +3,7 @@ import { asset } from "../asset.js";
 import { ASSETS } from "./toinelagBouyguesKidsWatch.assets.js";
 import { ASSETS as SFR_ASSETS } from "./toinelagSfrKidsWatch.assets.js";
 import { ASSETS as MSC_ASSETS } from "./cyrilMscYachtClub.assets.js";
+import { ASSETS as PONANT_ASSETS } from "./cyrilPonant.assets.js";
 import "./toinelagBouyguesKidsWatch.css";
 
 const CYAN = "#009CCC";
@@ -14,6 +15,9 @@ function brandOf(slide) {
   }
   if (slide?.brand === "msc") {
     return { deck: "cyril-msc", logo: MSC_ASSETS.logoMsc, accent: "#C6A15A" };
+  }
+  if (slide?.brand === "ponant") {
+    return { deck: "cyril-ponant", logo: PONANT_ASSETS.logoPonant, accent: "#C9A24B" };
   }
   return { deck: "toinelag-bt", logo: ASSETS.logoBouygues, accent: CYAN };
 }

@@ -9,11 +9,14 @@ import { buildCyrilMp4BanquesDeck, deblockCase, adopteCase } from "./decks/cyril
 import { buildToinelagBouyguesKidsWatchDeck } from "./decks/toinelagBouyguesKidsWatch.js";
 import { buildToinelagSfrKidsWatchDeck } from "./decks/toinelagSfrKidsWatch.js";
 import { buildCyrilMscYachtClubDeck } from "./decks/cyrilMscYachtClub.js";
+import { buildCyrilPonantDeck } from "./decks/cyrilPonant.js";
 import { buildFgcBpPremierRestoDeck } from "./decks/fgcBpPremierResto.js";
 import { collaborationTotal, concept, envelopesTotal } from "./decks/fgcBpPremierResto.config.js";
 import { buildFgcBpPremierRestoV2Deck } from "./decks/fgcBpPremierRestoV2.js";
 import { buildFgcPicardDeck } from "./decks/fgcPicard.js";
 import { buildFarRosterDeck } from "./decks/farRoster.js";
+import { buildGroupeLaPorteDeck, GROUPE_STATS } from "./decks/groupeLaPorte.js";
+import { buildToinelagOralbDeck } from "./decks/toinelagOralb.js";
 
 const total = sumValues(GALLERY_BUDGET.items);
 if (total !== 180) {
@@ -407,6 +410,38 @@ if (msc.themeOverrides?.accent !== "#C6A15A") {
   console.error("deck MSC: accent attendu #C6A15A");
   process.exit(1);
 }
+
+const groupe = buildGroupeLaPorteDeck();
+const groupeIds = ["cover", "groupe", "cyrilmp4", "cyrilmp4-audience", "cyrilstudio", "cyrilstudio-audience", "cyrilaporte"];
+if (groupe.id !== "groupe-la-porte" || groupe.slides.length !== 7) {
+  console.error("deck groupe: 7 slides attendues", groupe.id, groupe.slides.length);
+  process.exit(1);
+}
+if (groupe.slides.map((s) => s.id).join() !== groupeIds.join()) {
+  console.error("deck groupe: ids inattendus", groupe.slides.map((s) => s.id));
+  process.exit(1);
+}
+if (groupe.exportName !== "Groupe_La_Porte_CYRILmp4_CYRILstudio_CYRILaporte") {
+  console.error("deck groupe: exportName incorrect", groupe.exportName);
+  process.exit(1);
+}
+const oralb = buildToinelagOralbDeck();
+if (oralb.id !== "toinelag-oralb" || oralb.slides.length !== 1 || oralb.slides[0].layout !== "toinelagOralbBoard") {
+  console.error("deck Oral-B: board unique attendue", oralb.id, oralb.slides);
+  process.exit(1);
+}
+if (oralb.exportName !== "Toinelag_x_Oral-B_iO_Kids") {
+  console.error("deck Oral-B: exportName incorrect", oralb.exportName);
+  process.exit(1);
+}
+if (GROUPE_STATS.mp4.youtube !== "5,24M" || GROUPE_STATS.studio.youtube !== "1,14M") {
+  console.error("deck groupe: compteurs YouTube inattendus", GROUPE_STATS);
+  process.exit(1);
+}
+if (GROUPE_STATS.mp4.youtubeAvg !== "1,6M" || GROUPE_STATS.studio.youtubeAvg !== "870k") {
+  console.error("deck groupe: moyennes inattendues", GROUPE_STATS);
+  process.exit(1);
+}
 const mscBlob = JSON.stringify(msc);
 for (const forbidden of ["PONANT", "Ponant", "Explora Journeys", "expédition", "esprit PONANT", "Bouygues", "#009CCC", "investigation", "detail hunt", "verdict", "hunted"]) {
   if (mscBlob.includes(forbidden)) {
@@ -433,6 +468,43 @@ for (const required of [
   }
 }
 
+const ponant = buildCyrilPonantDeck();
+const ponantIds = ["cover", "creator", "concept", "format", "integration", "benefits", "close"];
+if (ponant.id !== "ponant" || ponant.slides.length !== 7) {
+  console.error("deck PONANT: 7 slides attendues", ponant.id, ponant.slides.length);
+  process.exit(1);
+}
+if (ponant.slides.map((s) => s.id).join() !== ponantIds.join()) {
+  console.error("deck PONANT: ids inattendus", ponant.slides.map((s) => s.id));
+  process.exit(1);
+}
+if (ponant.exportName !== "PONANT_x_CYRILmp4" || ponant.themeOverrides?.accent !== "#C9A24B") {
+  console.error("deck PONANT: export ou accent incorrect", ponant.exportName, ponant.themeOverrides);
+  process.exit(1);
+}
+const ponantBlob = JSON.stringify(ponant);
+for (const required of [
+  "J'ai cherché tous les détails cachés",
+  "d'une croisière de luxe.",
+  "5,21M",
+  "8,5M+",
+  "La traque des détails",
+  "Le verdict",
+  "Un format hero YouTube + découpes sociales",
+  "PONANT tient un vrai rôle, pas un simple placement.",
+  "Call de cadrage × PONANT",
+  "Tournage enquête immersive à bord (TBC)",
+]) {
+  if (!ponantBlob.includes(required)) {
+    console.error("deck PONANT: mention manquante", required);
+    process.exit(1);
+  }
+}
+if (ponantBlob.includes("MSC Yacht Club") || ponantBlob.includes("Yacht Club")) {
+  console.error("deck PONANT: contenu MSC");
+  process.exit(1);
+}
+
 console.log("studio assert ok", {
   budget: total,
   slides: deck.slides.length,
@@ -443,5 +515,7 @@ console.log("studio assert ok", {
   fgcBpV2: fgcV2.slides.length,
   picard: picard.slides.length,
   roster: roster.slides.length,
+  groupe: groupe.slides.length,
   msc: msc.slides.length,
+  ponant: ponant.slides.length,
 });

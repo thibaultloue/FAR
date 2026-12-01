@@ -1,0 +1,325 @@
+@font-face {
+  font-family: Manrope;
+  src: url("/decks/fgc-bp-premier-resto/fonts/manrope-400.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: Manrope;
+  src: url("/decks/fgc-bp-premier-resto/fonts/manrope-700.woff2") format("woff2");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: Manrope;
+  src: url("/decks/fgc-bp-premier-resto/fonts/manrope-800.woff2") format("woff2");
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+}
+
+[data-deck="toinelag-oralb"] {
+  --ink: #141414;
+  --yellow: #ffe14a;
+  --blue: #1e74e8;
+  --paper: #fff4c2;
+  color: var(--ink);
+  font-family: Manrope, Arial, sans-serif;
+  font-synthesis: none;
+  -webkit-font-smoothing: antialiased;
+}
+[data-deck="toinelag-oralb"] *,
+[data-deck="toinelag-oralb"] *::before,
+[data-deck="toinelag-oralb"] *::after { box-sizing: border-box; }
+[data-deck="toinelag-oralb"] :is(h2, p, ul, li, figure) { margin: 0; }
+[data-deck="toinelag-oralb"] ul { list-style: none; padding: 0; }
+[data-deck="toinelag-oralb"] img { display: block; }
+
+[data-deck="toinelag-oralb"] .ob-slide {
+  width: 1360px;
+  height: 765px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 12px 14px 10px;
+  background: var(--paper);
+  color: var(--ink);
+  overflow: hidden;
+}
+.far-studio-canvas [data-deck="toinelag-oralb"] .ob-slide {
+  transform: scale(var(--fs-u));
+  transform-origin: top left;
+}
+
+[data-deck="toinelag-oralb"] .ob-top {
+  height: 64px;
+  flex: none;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 0 16px 0 12px;
+  background: var(--ink);
+  color: #fff;
+  border-radius: 16px;
+}
+[data-deck="toinelag-oralb"] .ob-top img {
+  width: 46px;
+  height: 46px;
+  border-radius: 12px;
+  object-fit: cover;
+  border: 2px solid var(--yellow);
+}
+[data-deck="toinelag-oralb"] .ob-brand { display: flex; flex-direction: column; gap: 4px; }
+[data-deck="toinelag-oralb"] .ob-lockup {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 26px;
+  font-weight: 800;
+  letter-spacing: -0.04em;
+  line-height: 1;
+  color: var(--yellow);
+}
+[data-deck="toinelag-oralb"] .ob-x { color: #fff; font-weight: 500; font-size: 20px; }
+[data-deck="toinelag-oralb"] .ob-oral {
+  background: var(--blue);
+  color: #fff;
+  border-radius: 999px;
+  padding: 3px 10px 4px;
+  font-size: 18px;
+}
+[data-deck="toinelag-oralb"] .ob-pill {
+  align-self: flex-start;
+  background: var(--yellow);
+  color: var(--ink);
+  border-radius: 999px;
+  padding: 2px 9px 3px;
+  font-size: 11px;
+  font-weight: 800;
+}
+[data-deck="toinelag-oralb"] .ob-sub {
+  margin-left: auto;
+  max-width: 460px;
+  text-align: right;
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 1.25;
+  color: rgba(255, 255, 255, 0.88);
+}
+
+[data-deck="toinelag-oralb"] .ob-main {
+  height: 437px;
+  flex: none;
+  display: grid;
+  grid-template-columns: 748px minmax(0, 1fr) 168px;
+  gap: 8px;
+  min-height: 0;
+}
+[data-deck="toinelag-oralb"] .ob-collage {
+  position: relative;
+  display: grid;
+  grid-template-columns: 1.35fr 1fr;
+  grid-template-rows: 1fr 1fr;
+  gap: 6px;
+  border-radius: 16px;
+  overflow: hidden;
+  background: var(--ink);
+}
+[data-deck="toinelag-oralb"] .ob-collage figure { position: relative; min-height: 0; overflow: hidden; }
+[data-deck="toinelag-oralb"] .ob-collage .is-hero { grid-row: 1 / 3; }
+[data-deck="toinelag-oralb"] .ob-collage img { width: 100%; height: 100%; object-fit: cover; }
+[data-deck="toinelag-oralb"] .ob-collage span {
+  position: absolute;
+  top: 8px;
+  left: 8px;
+  background: var(--ink);
+  color: var(--yellow);
+  border-radius: 999px;
+  padding: 3px 8px;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+[data-deck="toinelag-oralb"] .ob-thumb {
+  position: absolute;
+  left: 12px;
+  bottom: 12px;
+  width: 292px;
+  z-index: 2;
+  background: var(--yellow);
+  color: var(--ink);
+  border: 3px solid var(--ink);
+  border-radius: 16px;
+  padding: 8px 12px 10px;
+  box-shadow: 5px 5px 0 var(--ink);
+  transform: rotate(-1.5deg);
+}
+[data-deck="toinelag-oralb"] .ob-thumb p {
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--blue);
+}
+[data-deck="toinelag-oralb"] .ob-thumb strong {
+  display: block;
+  font-size: 64px;
+  line-height: 0.82;
+  letter-spacing: -0.05em;
+  font-weight: 800;
+}
+[data-deck="toinelag-oralb"] .ob-thumb em {
+  display: inline-block;
+  margin-top: 4px;
+  background: var(--blue);
+  color: #fff;
+  font-style: normal;
+  font-weight: 800;
+  font-size: 15px;
+  border-radius: 999px;
+  padding: 3px 10px 4px;
+}
+
+[data-deck="toinelag-oralb"] .ob-copy {
+  display: grid;
+  grid-template-rows: 1fr 1fr;
+  gap: 8px;
+  min-height: 0;
+}
+[data-deck="toinelag-oralb"] .ob-copy article,
+[data-deck="toinelag-oralb"] .ob-bottom article,
+[data-deck="toinelag-oralb"] .ob-product {
+  background: #fff;
+  border-radius: 16px;
+  border: 1.5px solid rgba(20, 20, 20, 0.1);
+  min-height: 0;
+}
+[data-deck="toinelag-oralb"] .ob-copy article,
+[data-deck="toinelag-oralb"] .ob-bottom article {
+  padding: 12px 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+[data-deck="toinelag-oralb"] h2 {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+[data-deck="toinelag-oralb"] .ob-ico {
+  width: 26px;
+  height: 26px;
+  border-radius: 8px;
+  display: grid;
+  place-items: center;
+  flex: none;
+}
+[data-deck="toinelag-oralb"] .ob-ico.is-blue { background: var(--blue); color: #fff; }
+[data-deck="toinelag-oralb"] .ob-ico.is-yellow { background: var(--yellow); color: var(--ink); }
+[data-deck="toinelag-oralb"] .ob-copy p,
+[data-deck="toinelag-oralb"] .ob-bottom p,
+[data-deck="toinelag-oralb"] .ob-bottom li {
+  font-size: 12.5px;
+  line-height: 1.34;
+  font-weight: 500;
+  color: #242424;
+}
+[data-deck="toinelag-oralb"] .ob-product {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 10px 12px;
+  text-align: center;
+  background:
+    linear-gradient(180deg, #d7ebff 0%, #fff 58%);
+}
+[data-deck="toinelag-oralb"] .ob-brush { width: 108px; height: auto; }
+[data-deck="toinelag-oralb"] .ob-sku {
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+[data-deck="toinelag-oralb"] .ob-name {
+  font-size: 22px;
+  font-weight: 800;
+  letter-spacing: -0.04em;
+  line-height: 1;
+}
+[data-deck="toinelag-oralb"] .ob-ed {
+  margin-top: 4px;
+  font-size: 12px;
+  font-weight: 800;
+  line-height: 1.25;
+  color: var(--blue);
+}
+
+[data-deck="toinelag-oralb"] .ob-bottom {
+  height: 196px;
+  flex: none;
+  display: grid;
+  grid-template-columns: 1.4fr 0.72fr 1fr;
+  gap: 8px;
+}
+[data-deck="toinelag-oralb"] .ob-bottom article.ob-budget {
+  background: var(--blue);
+  color: #fff;
+  border-color: var(--blue);
+  justify-content: center;
+  gap: 4px;
+}
+[data-deck="toinelag-oralb"] .ob-bottom article.ob-budget h2 { color: #fff; }
+[data-deck="toinelag-oralb"] .ob-bottom article.ob-budget .ob-sum {
+  font-size: 52px;
+  line-height: 1;
+  font-weight: 800;
+  letter-spacing: -0.04em;
+  color: var(--yellow);
+  margin-top: 8px;
+}
+[data-deck="toinelag-oralb"] .ob-bottom article.ob-budget .ob-for {
+  color: #fff;
+  font-size: 15px;
+  font-weight: 800;
+}
+[data-deck="toinelag-oralb"] .ob-bottom ul { display: flex; flex-direction: column; gap: 8px; margin-top: 4px; }
+[data-deck="toinelag-oralb"] .ob-bottom li {
+  position: relative;
+  padding-left: 14px;
+}
+[data-deck="toinelag-oralb"] .ob-bottom li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 6px;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--blue);
+}
+
+[data-deck="toinelag-oralb"] .ob-foot {
+  height: 22px;
+  flex: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  font-size: 12px;
+  font-weight: 700;
+  color: rgba(20, 20, 20, 0.72);
+}
+[data-deck="toinelag-oralb"] .ob-foot i {
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: var(--blue);
+}

@@ -3,10 +3,13 @@ import { cyrilMp4BanquesDeck, buildCyrilMp4BanquesDeck } from "./decks/cyrilMp4B
 import { toinelagBouyguesKidsWatchDeck } from "./decks/toinelagBouyguesKidsWatch.js";
 import { toinelagSfrKidsWatchDeck } from "./decks/toinelagSfrKidsWatch.js";
 import { cyrilMscYachtClubDeck } from "./decks/cyrilMscYachtClub.js";
+import { cyrilPonantDeck } from "./decks/cyrilPonant.js";
 import { fgcBpPremierRestoDeck } from "./decks/fgcBpPremierResto.js";
 import { fgcBpPremierRestoV2Deck } from "./decks/fgcBpPremierRestoV2.js";
 import { fgcPicardDeck } from "./decks/fgcPicard.js";
 import { farRosterDeck } from "./decks/farRoster.js";
+import { groupeLaPorteDeck } from "./decks/groupeLaPorte.js";
+import { toinelagOralbDeck } from "./decks/toinelagOralb.js";
 
 const decks = {};
 
@@ -24,6 +27,10 @@ const STUDIO_ALIASES = {
   "toinelag-sfr": "toinelag-sfr-kids-watch",
   toinelagsfr: "toinelag-sfr-kids-watch",
   kidswatchsfr: "toinelag-sfr-kids-watch",
+  croisiere: "ponant",
+  cyrilponant: "ponant",
+  ponantcyril: "ponant",
+  croisierecyril: "ponant",
   msc: "cyril-mp4-msc-yacht-club",
   yachtclub: "cyril-mp4-msc-yacht-club",
   cyrilmsc: "cyril-mp4-msc-yacht-club",
@@ -40,6 +47,12 @@ const STUDIO_ALIASES = {
   farroster: "far-roster",
   roster: "far-roster",
   createurs: "far-roster",
+  laporte: "groupe-la-porte",
+  oralb: "toinelag-oralb",
+  toinelagoralb: "toinelag-oralb",
+  "toinelag-oral-b": "toinelag-oralb",
+  groupelaporte: "groupe-la-porte",
+  "groupe-laporte": "groupe-la-porte",
 };
 
 export function registerStudioDeck(deck) {
@@ -79,10 +92,13 @@ registerStudioDeck(cyrilMp4BanquesDeck);
 registerStudioDeck(toinelagBouyguesKidsWatchDeck);
 registerStudioDeck(toinelagSfrKidsWatchDeck);
 registerStudioDeck(cyrilMscYachtClubDeck);
+registerStudioDeck(cyrilPonantDeck);
 registerStudioDeck(fgcBpPremierRestoDeck);
 registerStudioDeck(fgcBpPremierRestoV2Deck);
 registerStudioDeck(fgcPicardDeck);
 registerStudioDeck(farRosterDeck);
+registerStudioDeck(groupeLaPorteDeck);
+registerStudioDeck(toinelagOralbDeck);
 
 if (import.meta.env.DEV) {
   const { galleryDeck } = await import("./galleryDeck.js");
